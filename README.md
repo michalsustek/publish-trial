@@ -1,5 +1,7 @@
 # textcase
 
+Converts the letter case of text on the command line.
+
 ## What it does
 
 `textcase` is a command-line tool that converts text from one letter case to another or to snake case, writes it in reverse order, writes each character twice, or puts a space, a hyphen or a dot between its characters.
