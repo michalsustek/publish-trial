@@ -1,0 +1,5 @@
+# Line ends: kept as they are written (Unix),
+# so that git does not announce a conversion at every commit.
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
