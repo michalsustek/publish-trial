@@ -2,6 +2,10 @@
 
 User-visible changes, newest first.
 
+## v1.0.1 - 2026-12-24
+
+- The README says in its first line what the tool is. The program is unchanged: `textcase --version` still prints `textcase 1.0.0`.
+
 ## v1.0.0 - 2026-12-24
 
 - New case `snake`: `textcase snake "Hello World"` prints `hello_world`. Every letter becomes lower case, every run of spaces or other blank characters inside a line becomes one underscore, and blanks at the start and end of a line are dropped; everything else, line breaks included, stays as it is.
